@@ -1,35 +1,3 @@
-dodawanie do listy zbanowanych
-curl -X POST http://localhost:8001/api/banned \
-   -H "Accept: application/json" \
-   -H "Content-Type: application/json" \
-   -H "X-SUPER-SECRET-KEY: kP8rYn9xM2vT4qJ6bC5W" \
-   -d '{"name": "bulbasaur"}'
-
-usuwanie z listy
-curl -X DELETE http://localhost:8001/api/banned/{id} \
-   -H "X-SUPER-SECRET-KEY: kP8rYn9xM2vT4qJ6bC5W" \
-   -H "Accept: application/json"
-
-lista zbanwanych:
-curl http://localhost:8001/api/banned \
-   -H "Accept: application/json" \
-   -H "X-SUPER-SECRET-KEY: kP8rYn9xM2vT4qJ6bC5W"
-
-
-dodanie nowego pokemona
-
-curl -X POST http://localhost:8001/api/info \
-  -H "Accept: application/json" \
-  -H "Content-Type: application/json" \
-  -H "X-SUPER-SECRET-KEY: kP8rYn9xM2vT4qJ6bC5W" \
-  -d '{"name": "custom-pokemon", "data": {"type": "fire"}}'
-
-
-APP_SECRET_KEY=kP8rYn9xM2vT4qJ6bC5W
-
-
-
-
 
 1.
 git clone <repo>
